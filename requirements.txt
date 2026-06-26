@@ -1,0 +1,12 @@
+# Core CV / detection
+ultralytics>=8.3
+sahi>=0.11
+huggingface_hub>=0.20
+opencv-python>=4.8
+numpy>=1.24
+scipy>=1.10
+
+# Deep learning — install the CUDA build that matches your GPU:
+#   https://pytorch.org/get-started/locally/
+torch>=2.0
+torchvision>=0.15
