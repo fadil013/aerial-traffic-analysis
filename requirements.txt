@@ -6,7 +6,10 @@ opencv-python>=4.8
 numpy>=1.24
 scipy>=1.10
 
-# Deep learning — install the CUDA build that matches your GPU:
+# Deep learning (install the CUDA build that matches your GPU):
 #   https://pytorch.org/get-started/locally/
 torch>=2.0
 torchvision>=0.15
+
+# Optional: only for the ALPR feasibility stage (pipeline/07_plates.py)
+easyocr>=1.7

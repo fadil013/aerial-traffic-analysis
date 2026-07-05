@@ -1,34 +1,23 @@
-# Data / intermediates (regenerable)
+# Model weights (auto-downloaded by ultralytics on first run, 100MB+)
+yolo11x.pt
+*.pt
+
+# Generated / intermediate pipeline artifacts
 frames/
 pipeline/out/
-*.pkl
-*.npy
-
-# Model weights (auto-downloaded on first run)
-*.pt
-*.onnx
-*.pth
-
-# Source / output media
-input.mp4
-*.mp4
-*.avi
-*.mov
+detected/
 
 # Python
 __pycache__/
-*.pyc
-*.pyo
+*.py[cod]
 .venv/
 venv/
 env/
+*.egg-info/
 
-# Tooling / editors
+# Tooling / editor / OS
 .claude/
 .vscode/
 .idea/
 .DS_Store
 Thumbs.db
-
-# Caches
-.cache/
